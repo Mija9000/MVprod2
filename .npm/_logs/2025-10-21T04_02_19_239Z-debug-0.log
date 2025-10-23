@@ -1,0 +1,19 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@11.6.2
+2 info using node@v22.20.0
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/opt/c9/dependencies/node-pty-node22-linux-x64/44c084b625340b9d3a1c2c5d916c5c161966bbb774fa05b97bf4a730af3ea9f24172251474067a779e2952c9250b4cfa27bb675fe48a742664563fa7a54ef8b7/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm ls
+8 verbose argv "ls" "--json" "--depth" "2"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2025-10-21T04_02_19_239Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2025-10-21T04_02_19_239Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 verbose cwd /opt/c9/dependencies/node-pty-node22-linux-x64/44c084b625340b9d3a1c2c5d916c5c161966bbb774fa05b97bf4a730af3ea9f24172251474067a779e2952c9250b4cfa27bb675fe48a742664563fa7a54ef8b7
+14 verbose os Linux 6.8.0-1040-aws
+15 verbose node v22.20.0
+16 verbose npm  v11.6.2
+17 verbose exit 0
+18 info ok

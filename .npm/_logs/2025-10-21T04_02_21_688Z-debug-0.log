@@ -1,0 +1,20 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@11.6.2
+2 info using node@v22.20.0
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/usr/lib/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm ls
+8 verbose argv "ls" "--json" "--depth" "2"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2025-10-21T04_02_21_688Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2025-10-21T04_02_21_688Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly logfile done cleaning log files
+14 verbose cwd /usr/lib
+15 verbose os Linux 6.8.0-1040-aws
+16 verbose node v22.20.0
+17 verbose npm  v11.6.2
+18 verbose exit 0
+19 info ok

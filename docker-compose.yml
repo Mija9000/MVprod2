@@ -1,0 +1,62 @@
+version: "3.9"
+services:
+  productos-service:
+    build: ./productos-service
+    container_name: productos-service
+    environment:
+      DATABASE_URL: mysql+pymysql://root:password123@3.216.76.22:3306/productos_db
+    ports:
+      - "5001:5001"
+    restart: unless-stopped
+
+  ordenes-service:
+    build: ./ordenes-service
+    container_name: ordenes-service
+    environment:
+      DB_HOST: 3.216.76.22
+      DB_NAME: ordenes_db
+      DB_USER: postgres
+      DB_PASSWORD: password123
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  proveedores-service:
+    build: ./proveedores-service
+    container_name: proveedores-service
+    environment:
+      MONGO_URI: mongodb://root:password123@3.216.76.22:27017/proveedores_db?authSource=admin
+      PORT: 3000
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  integracion-service:
+    build: ./integracion-service
+    container_name: integracion-service
+    environment:
+      PRODUCTOS_SERVICE_URL: http://productos-service:5001
+      ORDENES_SERVICE_URL: http://ordenes-service:8080
+      PROVEEDORES_SERVICE_URL: http://proveedores-service:3000
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  analitico-service:
+    build: ./analitico-service
+    container_name: analitico-service
+    environment:
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      AWS_PROFILE: ${AWS_PROFILE:-default}
+      ATHENA_DATABASE: ${ATHENA_DATABASE:-inventario_db}
+      ATHENA_OUTPUT_LOCATION: ${ATHENA_OUTPUT_LOCATION}
+    ports:
+      - "9000:9000"
+    volumes:
+      - ~/.aws:/root/.aws:ro
+    restart: unless-stopped
+
+networks:
+  default:
+    external:
+      name: inventario-network

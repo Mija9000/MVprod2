@@ -1,0 +1,19 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@11.6.2
+2 info using node@v22.20.0
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/opt/c9/dependencies/extensionHost/b2db642406512efdbd2de6c3ada63843b8e7579d0571d2700cc415bce36a3ec8ebb1e7b57c47e9896f5fbdfe327ba9dd07dfa9c4d6004a35f2a8c3a22cc6995e/package/c9-extensions/git-base/.npmrc
+5 silly config load:file:/home/ubuntu/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm ls
+8 verbose argv "ls" "--json" "--depth" "2"
+9 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2025-10-21T04_02_18_416Z-
+10 verbose logfile /home/ubuntu/.npm/_logs/2025-10-21T04_02_18_416Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 verbose cwd /opt/c9/dependencies/extensionHost/b2db642406512efdbd2de6c3ada63843b8e7579d0571d2700cc415bce36a3ec8ebb1e7b57c47e9896f5fbdfe327ba9dd07dfa9c4d6004a35f2a8c3a22cc6995e/package/c9-extensions/git-base
+14 verbose os Linux 6.8.0-1040-aws
+15 verbose node v22.20.0
+16 verbose npm  v11.6.2
+17 verbose exit 0
+18 info ok
